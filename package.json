@@ -1,0 +1,15 @@
+{
+  "name": "meta-whatsapp-webhook-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local developer toolkit for inspecting, validating and replaying WhatsApp webhook events",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test",
+    "toolkit": "node cli.js"
+  },
+  "repository": {"type":"git","url":"https://github.com/anuragchalia/MetaWebhookTesting.git"}
+}

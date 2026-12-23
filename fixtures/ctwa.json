@@ -1,0 +1,49 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "100000000000001",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550100000",
+              "phone_number_id": "100000000000002"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Synthetic Tester"
+                },
+                "wa_id": "15550100001"
+              }
+            ],
+            "messages": [
+              {
+                "from": "15550100001",
+                "id": "wamid.example.text",
+                "timestamp": "1700000000",
+                "type": "text",
+                "text": {
+                  "body": "I have a question"
+                },
+                "referral": {
+                  "source_url": "https://example.invalid/ad",
+                  "source_type": "ad",
+                  "source_id": "100000000000004",
+                  "headline": "Example ad",
+                  "body": "Synthetic ad",
+                  "media_type": "image",
+                  "image_url": "https://example.invalid/image.jpg",
+                  "ctwa_clid": "synthetic-click-id"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
